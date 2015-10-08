@@ -3,9 +3,9 @@ Please do the [UI5 Walkthrough](https://openui5.hana.ondemand.com/#docs/guide/26
 
 There has already been a directory created for the walkthrough code at _src/main/webapp/walkthrough_.
 
-You can access the it browsing to [localhost:8080/todo/walkthrough](http://localhost:8080/todo/walkthrough)
+You can access the code at [http://localhost:8080/todo/walkthrough](http://localhost:8080/todo/walkthrough).
 
-As a small modification to Step 4, also implement a sap.m.Button showing the text: "Hello World".
+As a small modification to Step 4: Also implement a sap.m.Button showing the text: "Hello World".
 
 Use the [API Reference](https://openui5.hana.ondemand.com/#docs/api/symbols/sap.ui.html) and [UI5 Explored](https://openui5.hana.ondemand.com/explored.html) in order to learn about the api.
 
