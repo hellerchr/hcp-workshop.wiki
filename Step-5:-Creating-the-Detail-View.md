@@ -13,7 +13,9 @@ Implement the UI in the file _Detail.view.xml_ by leveraging the following UI5 C
 * sap.m.StandardListItem (properties: title, selected, visible)
 
 ### Detail.controller.js
-Implement _handleTaskCheckboxPress()_
+Implement _handleTaskCheckboxPress()_.
+When a checkbox is selected it's changed _done_ status should be updated on the backend in respective.
+Perform an http request to update the task item by leveraging the Rest util. (_PUT /{id}/task/{task_id}_)
 
 ### Help
 * Have detailed look at aggregation binding, you need it for the sap.m.List Control: [Aggregation Binding](https://openui5.hana.ondemand.com/#docs/guide/bf71375454654b44af01379a3c3a6273.html)
