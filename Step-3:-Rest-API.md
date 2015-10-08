@@ -1,5 +1,4 @@
-A REST API is typically a stateless HTTP API. Stateless means, that all information relevant to process the request is send with the client. 
-This allows easier scalability of my application. In a REST based architecture everything is a resource.
+A REST API is typically a stateless HTTP API. Stateless means, that all information relevant to process the request is send with the client. This enables scalability of the application.
 
 JAX-RS (Java API for RESTful Web Services) is a java standard which supports an annotation based creation of such services.
 
@@ -9,14 +8,14 @@ JDI (Java Dependecy Injection) is a java standard for injecting object into clas
 
 ### Task
 Enhance your Entity classes for JAX-B by implementing the necessary annotations.
-Annotate your "Task.getTaskList()" Method with @XMLTransient.
+Annotate your "Task.getTaskList()" method with @XMLTransient.
 	
 Implement a class **TasklistAPI** in the package **com.sap.todo.api**
-Annotate the class with @Path("/tasklist") to set it's path. All methods you implement will be relative to that path.
+Annotate the class with @Path("/tasklist"). All methods in that class will be relative to that path.
 
-Also annotate the class for consuming and producing JSON.
+Also annotate the class for consuming and producing JSON (@Consumes annotation).
 
-Use @Inject to inject both TaskListDAO and TaskDAO to your class.
+Use @Inject to dependency inject both TaskListDAO and TaskDAO to your class.
 
 Create a method for every listed endpoint below and annotate them with the correct JAX-RS annotations.
 Implement the required behaviour by leveraging your DAO classes. 
@@ -30,10 +29,10 @@ POST        | /{id}/task/          | Create a new Task for a specific Tasklist  
 PUT         | /{id}/task/{task_id} | Update a specific Task of a specific Tasklist    |
 PUT         | /{id}/done_tasks     | Delete all Tasks marked as 'Done'                |
 
-You can test the REST API via browser [http://localhost:8080/todo/api/tasklist](http://localhost:8080/todo/api/tasklist) or a REST Client.
+You can test the REST API via your browser at [http://localhost:8080/todo/api/tasklist](http://localhost:8080/todo/api/tasklist) or a REST Client.
 
 ### Help
-Try to implement the functionality by using DAO .findAll() .persist() .merge() .remove()
+You can implement most of the functionality by using DAO .findAll() .persist() .merge() .remove()
 
 You will need the following JAX_B Annotations
 * @XmlRootElement
