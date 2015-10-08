@@ -1,10 +1,10 @@
 JPA (Java Persistence API) is a Object Relational Mapper (ORM).
-It maps Database Rows to Java Objects, and makes it easier to implement a database persistence.
+It maps database tables and rows to java classes and objects. It also provides a more convenient and intuitive way to access your data from your application logic.
 
 ### Task
 Implement two entity classes **Task** and **Tasklist** in the package **"com.sap.todo.entity"**.
 
-Hint: JPA always needs an empty constructor in your entity class in order to work.
+Hint: JPA requires an empty constructor in your entity class in order to work.
 
 _Don't forget to implement all Getter/Setter Methods._
 
