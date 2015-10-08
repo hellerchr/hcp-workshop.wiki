@@ -6,8 +6,9 @@
 5. Optional: [Chrome Advanced Rest Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo)
 
 ## Import & Run Project
-1. Open Eclipse -> File -> Import -> Maven -> Existing Maven Project
-2. Right Click on Project -> Run as -> Run on Server -> Manually Define new Server -> SAP -> Java Web Tomcat 7 Server -> Set HANA Cloud SDK Location
+1. Download Project: [tutorial_base.zip](https://github.com/cheller/hcp-workshop/archive/tutorial_base.zip)
+2. Open Eclipse -> File -> Import -> Maven -> Existing Maven Project
+3. Right Click on Project -> Run as -> Run on Server -> Manually Define new Server -> SAP -> Java Web Tomcat 7 Server -> Set HANA Cloud SDK Location
 
 ## Add Logon User
 Double-click on "Java Web Tomcat 7 Server" -> Tab Users -> + icon -> add User
