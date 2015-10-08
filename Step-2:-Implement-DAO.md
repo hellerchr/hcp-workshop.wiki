@@ -1,7 +1,7 @@
-A DAO (Database Access Object) is design pattern in object oriented software development.
+A DAO (Database Access Object) is a design pattern in object oriented software development.
 The DAO class provides functionality to retrieve and store database objects on a persistence layer (e.g. a database).
 
-As all the specific logic on how to interact with the persistence layer is modularized it is easier to maintain and also allows us to replace the persistence layer later on.
+All the specific logic on how to interact with the persistence layer is centrally modularized, this simplifies the maintainance a lot and also allows the replace of the persistence layer.
 
 JPQL is a SQL like dialect for querying objects.
 
