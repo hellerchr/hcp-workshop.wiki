@@ -18,7 +18,7 @@ When a checkbox is selected it's changed _done_ status should be updated on the 
 Perform an http request to update the task item by leveraging the Rest util. (_PUT /{id}/task/{task_id}_)
 
 ### Help
-* Have detailed look at aggregation binding, you need it for the sap.m.List Control: [Aggregation Binding](https://openui5.hana.ondemand.com/#docs/guide/bf71375454654b44af01379a3c3a6273.html)
+* Have detailed look at aggregation binding, you will need it for the sap.m.List control: [Aggregation Binding](https://openui5.hana.ondemand.com/#docs/guide/bf71375454654b44af01379a3c3a6273.html)
 
 * You can use expression binding for the visible property on the StandardListItems: [Expression Binding](https://openui5.hana.ondemand.com/docs/guide/daf6852a04b44d118963968a1239d2c0.html)
 
