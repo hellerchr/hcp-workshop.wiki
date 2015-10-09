@@ -1,4 +1,4 @@
-JPA (Java Persistence API) is a Object Relational Mapper (ORM).
+JPA (Java Persistence API) is an Object Relational Mapper (ORM).
 It maps database tables and rows to java classes and objects. It also provides a more convenient and intuitive way to access your data from your application logic.
 
 ### Task
