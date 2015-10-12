@@ -1,7 +1,7 @@
 ### Task
 Please do the [UI5 Walkthrough](https://openui5.hana.ondemand.com/#docs/guide/2680aa9b16c14a00b01261d04babbb39.html) until (including) Step 7: JSON Model.
 
-There has already been a directory created for the walkthrough code at _src/main/webapp/walkthrough_.
+There has already been a directory created for you to put the walkthrough code at _src/main/webapp/walkthrough_.
 
 You can access the code at [http://localhost:8080/todo/walkthrough](http://localhost:8080/todo/walkthrough).
 
