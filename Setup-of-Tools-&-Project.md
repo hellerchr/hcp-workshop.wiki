@@ -20,5 +20,6 @@ Restart the Server.
 
 ## Access Application
 Open your browser on [http://localhost:8080/todo](http://localhost:8080/todo)
+
 In case you can successfully logon and see a light blue background, you are good to go!
 You will complete the application in the scope of this course.
