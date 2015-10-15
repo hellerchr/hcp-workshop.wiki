@@ -2,7 +2,7 @@
 [http://account.hanatrial.ondemand.com](https://account.hanatrial.ondemand.com/)
 
 ## Install Tools
-1. Download & Unzip [Eclipse Mars for Java EE Developers](http://www.eclipse.org/downloads/packages/release/Mars/1)
+1. Download & Unzip [Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/packages/release/Mars/1)
 2. Open Eclipse -> Help -> Install New Software https://tools.hana.ondemand.com/mars
 3. Download & Unzip [HANA Cloud SDK - Tomcat 7](https://tools.hana.ondemand.com/sdk/neo-java-web-sdk-2.35.9.1.zi1)
 4. Install Maven: [Tutorial](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
