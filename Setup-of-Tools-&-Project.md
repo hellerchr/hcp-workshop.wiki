@@ -1,3 +1,6 @@
+## Register HANA Trial Account
+[http://account.hanatrial.ondemand.com](https://account.hanatrial.ondemand.com/)
+
 ## Install Tools
 1. Download & Unzip [Eclipse Mars for Java EE](http://www.eclipse.org/downloads/packages/release/Mars/1)
 2. Open Eclipse -> Help -> Install New Software https://tools.hana.ondemand.com/mars
