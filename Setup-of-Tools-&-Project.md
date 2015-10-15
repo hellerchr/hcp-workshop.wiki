@@ -3,9 +3,7 @@
 
 ## Install Tools
 1. Download & Unzip [Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/packages/release/Mars/1)
-2. Open Eclipse -> Help -> Install New Software https://tools.hana.ondemand.com/mars
-
-Install HANA Cloud and UI5 Tools
+2. Open Eclipse -> Help -> Install New Software https://tools.hana.ondemand.com/mars -> Install HANA Cloud and UI5 Tools
 
 3. Download & Unzip [HANA Cloud SDK - Tomcat 7](https://tools.hana.ondemand.com/sdk/neo-java-web-sdk-2.35.9.1.zip)
 4. Install Maven: [Tutorial](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
