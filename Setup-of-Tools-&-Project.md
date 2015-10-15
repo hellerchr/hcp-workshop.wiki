@@ -22,8 +22,3 @@ Restart the Server.
 Open your browser on [http://localhost:8080/todo](http://localhost:8080/todo)
 
 The API you will implement will be located at [http://localhost:8080/todo/api/tasklist](http://localhost:8080/todo/api/tasklist)
-
-## Final Solution
-[tutorial_final.zip](https://github.com/cheller/hcp-workshop/archive/tutorial_final.zip)
-[diff](https://github.com/cheller/hcp-workshop/commit/cbb1f942ce48941383b0273a5d61e4ae697e3044?diff=unified)
-In your own interest, only use this as last resort :-)
