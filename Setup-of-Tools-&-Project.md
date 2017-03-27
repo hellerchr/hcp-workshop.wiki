@@ -9,6 +9,6 @@
 5. Optional: Install [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) for local testing
 
 ## Import & Run Project
-1. Download & Unzip Project: [alexa-workshop-master.zip](https://github.wdf.sap.corp/_codeload/d-shop-wdf/alexa-workshop/zip/master)
+1. Download & Unzip Project: [hcp-workshop-master.zip](https://codeload.github.com/hellerchr/hcp-workshop/zip/master)
 2. Open Eclipse -> File -> Import -> Maven -> Existing Maven Project
 3. Optional: Right Click on Project -> Run as -> Run on Server -> Manually Define new Server -> SAP -> Java Web Tomcat 8
